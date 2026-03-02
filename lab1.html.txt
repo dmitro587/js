@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №1 - Завдання 1</title>
+</head>
+<body>
+    <h1>Лабораторна робота №1</h1>
+    <h2>Завдання 1: Перевірка цілих чисел та пошук простих чисел</h2>
+    <p>Відкрийте консоль браузера (F12) для перегляду результатів</p>
+    
+    <script src="lab2-1.js"></script>
+    <script>
+        console.log("=== Демонстрація роботи функцій ===\n");
+        
+        console.log("--- Функція isInteger ---");
+        console.log("isInteger(1):", isInteger(1));
+        console.log("isInteger(1.5):", isInteger(1.5));
+        console.log("isInteger(-0.5):", isInteger(-0.5));
+        console.log("isInteger(100):", isInteger(100));
+        console.log("isInteger(-3):", isInteger(-3));
+        
+        console.log("\n--- Функція findPrimes ---");
+        console.log("Прості числа на інтервалі [1, 20]:");
+        findPrimes(1, 20);
+        
+        console.log("\nПрості числа на інтервалі [10, 50]:");
+        findPrimes(10, 50);
+        
+        console.log("\nПрості числа на інтервалі [70, 100]:");
+        findPrimes(70, 100);
+    </script>
+</body>
+</html>

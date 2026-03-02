@@ -1,0 +1,22 @@
+  function isInteger(num) {
+    return num % 1 === 0;
+}
+
+function isPrime(num) {
+    if (num <= 1) return false;
+    if (num <= 3) return true;
+    if (num % 2 === 0 || num % 3 === 0) return false;
+    
+    for (let i = 5; i * i <= num; i += 6) {
+        if (num % i === 0 || num % (i + 2) === 0) return false;
+    }
+    return true;
+}
+
+function findPrimes(a, b) {
+    for (let i = a; i <= b; i++) {
+        if (isPrime(i)) {
+            console.log(i);
+        }
+    }
+}

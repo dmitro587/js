@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №1 - Завдання 2</title>
+</head>
+<body>
+    <h1>Лабораторна робота №1</h1>
+    <h2>Завдання 2: Робота з регулярними виразами</h2>
+    <p>Відкрийте консоль браузера (F12) для перегляду результатів</p>
+    
+    <script src="lab2-2.js"></script>
+    <script>
+        console.log("=== Демонстрація роботи функцій з регулярними виразами ===\n");
+        
+        console.log("--- Функція isIPAddress ---");
+        console.log("isIPAddress('192.168.1.1'):", isIPAddress('192.168.1.1'));
+        console.log("isIPAddress('255.255.255.0'):", isIPAddress('255.255.255.0'));
+        console.log("isIPAddress('256.100.50.25'):", isIPAddress('256.100.50.25'));
+        console.log("isIPAddress('192.168.1'):", isIPAddress('192.168.1'));
+        console.log("isIPAddress('abc.def.ghi.jkl'):", isIPAddress('abc.def.ghi.jkl'));
+        
+        console.log("\n--- Функція findRGBA ---");
+        let text1 = "Кольори: rgba(255, 0, 0, 0.5) та rgb(0,255,0)";
+        console.log("Текст:", text1);
+        console.log("findRGBA:", findRGBA(text1));
+        console.log("findRGBA('Тут немає кольору'):", findRGBA('Тут немає кольору'));
+        
+        console.log("\n--- Функція findHexColor ---");
+        let text2 = "Кольори: #FF0000, #F00, #123456 та #GGG";
+        console.log("Текст:", text2);
+        console.log("findHexColor:", findHexColor(text2));
+        console.log("findHexColor('Тут немає кольору'):", findHexColor('Тут немає кольору'));
+        
+        console.log("\n--- Функція findTags ---");
+        let text3 = "<div><img src='1.jpg'><p>Текст</p><img src='2.png'><br></div>";
+        console.log("Текст:", text3);
+        console.log("findTags(text, 'img'):", findTags(text3, 'img'));
+        console.log("findTags(text, 'div'):", findTags(text3, 'div'));
+        
+        console.log("\n--- Функція findPosNum ---");
+        let text4 = "Числа: 10, -5, 3.14, 0, 42, -100, 7.5";
+        console.log("Текст:", text4);
+        console.log("findPosNum:", findPosNum(text4));
+        
+        console.log("\n--- Функція findDates ---");
+        let text5 = "Дата1: 2023-12-25, Дата2: 2024-01-01, неправильна: 2023-13-45";
+        console.log("Текст:", text5);
+        console.log("findDates:", findDates(text5));
+        
+        console.log("\n--- Функція findEmail ---");
+        let text6 = "Емейли: test@example.com, user.name@domain.co, invalid@email, info@site.net";
+        console.log("Текст:", text6);
+        console.log("findEmail:", findEmail(text6));
+    </script>
+</body>
+</html>
